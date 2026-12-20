@@ -228,8 +228,11 @@
       display: inline-flex; align-items: center; gap: 8px;
       padding: 12px 22px; border-radius: 10px; font-weight: 700; font-size: 0.96rem;
       background: var(--color-primary); color: #FFFFFF;
+      transition: background 0.15s ease, transform 0.15s ease, border-color 0.15s ease;
     }
+    .platform-pill:hover { background: var(--color-primary-hover); transform: translateY(-1px); }
     .platform-pill.alt { background: var(--color-dark-surface); border: 1px solid #334155; color: #F8FAFC; }
+    .platform-pill.alt:hover { background: #273449; border-color: #475569; }
     .cta-fine { font-size: 0.83rem; color: #94A3B8; margin: 0; }
 
     footer {
@@ -449,7 +452,7 @@
             All orders, messaging, and secure payments are handled exclusively on-platform for mutual protection.
           </p>
           <div class="cta-badges">
-            <span class="platform-pill">Hire us on Fiverr / Upwork</span>
+            <a class="platform-pill" href="https://www.fiverr.com/brightloop_lab" target="_blank" rel="noopener noreferrer">Hire us on Fiverr →</a>
             <a class="platform-pill alt" href="#portfolio">Review Portfolio Samples</a>
           </div>
           <p class="cta-fine">
