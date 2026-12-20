@@ -1,0 +1,6 @@
+Order ID,Order Date,Sales Region,Prod Category,Item Name,Qty,Unit Price
+ORD-1001,2026-01-08,  north america ,saas,  Workflow Starter Plan ,3,$49.00
+ORD-1002,01/14/2026,North America,Consulting,  Data Pipeline Audit ,1,"$1,250.00"
+ORD-1003,01/19/2026,  NORTH AMERICA,Automation,Invoice Extractor Setup,2,$320.00
+ORD-1002,2026-01-14,North America,Consulting,Data Pipeline Audit,1,$1250.00
+ORD-1004,2026-02-05,North America,SaaS,Workflow Pro Plan,4,$99.00

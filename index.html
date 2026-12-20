@@ -1,0 +1,474 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Brightloop Labs — Smart Automation &amp; Clean Web Builds, Delivered Fast</title>
+  <meta name="description" content="Brightloop Labs is an AI-assisted engineering studio offering Python data automation scripts, 24–48h responsive landing pages, and custom BYOK website AI chatbots worldwide." />
+  <meta property="og:title" content="Brightloop Labs — Smart Automation &amp; Clean Web Builds" />
+  <meta property="og:description" content="Productized Python automation ($20–$120), 24–48h landing pages ($80–$180), and BYOK AI chatbots ($50–$180). Hire us on Fiverr or Upwork." />
+  <meta property="og:type" content="website" />
+  <meta name="theme-color" content="#0F172A" />
+  <link rel="icon" type="image/svg+xml" href="assets/favicon.svg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&family=Plus+Jakarta+Sans:wght@700;800&display=swap" rel="stylesheet" />
+  <style>
+    :root {
+      --color-primary: #2563EB;
+      --color-primary-hover: #1D4ED8;
+      --color-accent: #06B6D4;
+      --color-success: #10B981;
+      --color-dark: #0F172A;
+      --color-dark-surface: #1E293B;
+      --color-bg-light: #F8FAFC;
+      --color-surface: #FFFFFF;
+      --color-border: #E2E8F0;
+      --color-text: #0F172A;
+      --color-text-muted: #475569;
+      --radius: 16px;
+      --max-w: 1120px;
+    }
+
+    *, *::before, *::after { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body {
+      margin: 0;
+      font-family: 'Inter', system-ui, -apple-system, sans-serif;
+      background: var(--color-bg-light);
+      color: var(--color-text);
+      line-height: 1.6;
+      overflow-x: hidden;
+    }
+
+    h1, h2, h3 {
+      font-family: 'Plus Jakarta Sans', 'Inter', system-ui, sans-serif;
+      letter-spacing: -0.02em;
+      line-height: 1.2;
+      margin: 0;
+    }
+    code {
+      font-family: 'JetBrains Mono', monospace;
+      font-size: 0.85em;
+      background: #EFF6FF;
+      color: #1E40AF;
+      padding: 2px 6px;
+      border-radius: 6px;
+    }
+    a { color: inherit; text-decoration: none; }
+
+    .skip-link {
+      position: absolute; left: -9999px; top: 8px;
+      background: var(--color-primary); color: #fff; padding: 10px 16px; border-radius: 8px; z-index: 100;
+    }
+    .skip-link:focus { left: 12px; }
+
+    .container { width: 100%; max-width: var(--max-w); margin: 0 auto; padding: 0 20px; }
+
+    /* Header */
+    .site-header {
+      position: sticky; top: 0; z-index: 40;
+      background: rgba(248, 250, 252, 0.92);
+      backdrop-filter: blur(12px);
+      border-bottom: 1px solid var(--color-border);
+    }
+    .header-inner {
+      display: flex; align-items: center; justify-content: space-between;
+      min-height: 68px; gap: 16px;
+    }
+    .brand {
+      display: inline-flex; align-items: center; gap: 10px;
+      font-family: 'Plus Jakarta Sans', sans-serif; font-weight: 800; font-size: 1.15rem;
+    }
+    .brand img { width: 32px; height: 32px; display: block; }
+    .nav-links {
+      display: none; gap: 26px; font-size: 0.92rem; font-weight: 500; color: var(--color-text-muted);
+    }
+    .nav-links a:hover, .nav-links a:focus-visible { color: var(--color-primary); }
+
+    .btn {
+      display: inline-flex; align-items: center; justify-content: center; gap: 8px;
+      padding: 12px 20px; border-radius: 10px; font-weight: 600; font-size: 0.93rem;
+      border: 1px solid transparent; cursor: pointer;
+      transition: background 0.15s ease, transform 0.15s ease, border-color 0.15s ease;
+    }
+    .btn:focus-visible { outline: 2px solid var(--color-accent); outline-offset: 2px; }
+    .btn-primary {
+      background: var(--color-primary); color: #FFFFFF;
+      box-shadow: 0 8px 20px rgba(37, 99, 235, 0.22);
+    }
+    .btn-primary:hover { background: var(--color-primary-hover); transform: translateY(-1px); }
+    .btn-secondary {
+      background: var(--color-surface); color: var(--color-text); border-color: var(--color-border);
+    }
+    .btn-secondary:hover { border-color: var(--color-primary); color: var(--color-primary); }
+    .btn-sm { padding: 9px 15px; font-size: 0.86rem; }
+
+    /* Hero */
+    .hero {
+      padding: 64px 0 56px;
+      background:
+        radial-gradient(circle at 12% 0%, rgba(37, 99, 235, 0.1), transparent 45%),
+        radial-gradient(circle at 88% 10%, rgba(6, 182, 212, 0.12), transparent 40%);
+      border-bottom: 1px solid var(--color-border);
+    }
+    .hero-inner { max-width: 780px; }
+    .hero-badge {
+      display: inline-flex; align-items: center; gap: 8px;
+      padding: 6px 14px; border-radius: 999px; font-size: 0.8rem; font-weight: 700;
+      background: linear-gradient(90deg, rgba(37, 99, 235, 0.12), rgba(6, 182, 212, 0.14));
+      color: var(--color-primary); margin-bottom: 18px;
+    }
+    .hero h1 { font-size: clamp(2rem, 5vw, 3.3rem); margin-bottom: 16px; }
+    .hero h1 span {
+      background: linear-gradient(90deg, var(--color-primary), var(--color-accent));
+      -webkit-background-clip: text; background-clip: text; color: transparent;
+    }
+    .hero p { font-size: 1.08rem; color: var(--color-text-muted); margin: 0 0 28px; max-width: 62ch; }
+    .hero-actions { display: flex; flex-wrap: wrap; gap: 12px; margin-bottom: 28px; }
+    .trust-row {
+      display: flex; flex-wrap: wrap; gap: 16px 24px;
+      font-size: 0.88rem; color: var(--color-text-muted); font-weight: 500;
+    }
+    .trust-row span { display: inline-flex; align-items: center; gap: 6px; }
+    .dot-ok { color: var(--color-success); font-weight: 800; }
+
+    /* Sections */
+    section { padding: 64px 0; }
+    .section-head { max-width: 660px; margin-bottom: 36px; }
+    .section-kicker {
+      color: var(--color-primary); font-size: 0.8rem; font-weight: 700;
+      text-transform: uppercase; letter-spacing: 0.08em; margin-bottom: 8px;
+    }
+    .section-head h2 { font-size: clamp(1.65rem, 3.5vw, 2.3rem); margin-bottom: 10px; }
+    .section-head p { color: var(--color-text-muted); margin: 0; }
+
+    /* Services */
+    .services-grid { display: grid; grid-template-columns: 1fr; gap: 22px; }
+    .service-card {
+      background: var(--color-surface); border: 1px solid var(--color-border);
+      border-radius: var(--radius); padding: 26px; display: flex; flex-direction: column;
+    }
+    .service-card.flagship {
+      border-color: var(--color-primary);
+      box-shadow: 0 12px 32px rgba(37, 99, 235, 0.08);
+    }
+    .service-top { display: flex; align-items: center; justify-content: space-between; gap: 10px; margin-bottom: 12px; }
+    .pill {
+      font-size: 0.72rem; font-weight: 700; text-transform: uppercase; letter-spacing: 0.06em;
+      padding: 4px 10px; border-radius: 999px;
+      background: #EFF6FF; color: var(--color-primary);
+    }
+    .pill-flagship { background: linear-gradient(90deg, var(--color-primary), var(--color-accent)); color: #fff; }
+    .service-card h3 { font-size: 1.22rem; margin-bottom: 8px; }
+    .service-card > p { color: var(--color-text-muted); font-size: 0.93rem; margin: 0 0 18px; }
+    .tier-list {
+      list-style: none; padding: 0; margin: 0 0 18px;
+      border-top: 1px solid var(--color-border); flex: 1;
+    }
+    .tier-list li {
+      display: flex; justify-content: space-between; align-items: center; gap: 10px;
+      padding: 10px 0; border-bottom: 1px solid var(--color-border); font-size: 0.9rem;
+    }
+    .tier-list strong { color: var(--color-text); font-family: 'Plus Jakarta Sans', sans-serif; }
+    .tier-note { font-size: 0.83rem; color: var(--color-text-muted); }
+
+    /* Portfolio */
+    .portfolio-section { background: var(--color-surface); border-top: 1px solid var(--color-border); border-bottom: 1px solid var(--color-border); }
+    .portfolio-grid { display: grid; grid-template-columns: 1fr; gap: 20px; }
+    .work-card {
+      background: var(--color-bg-light); border: 1px solid var(--color-border);
+      border-radius: var(--radius); padding: 24px;
+      display: flex; flex-direction: column; justify-content: space-between; gap: 16px;
+      transition: border-color 0.18s ease, transform 0.18s ease;
+    }
+    .work-card:hover { border-color: var(--color-primary); transform: translateY(-2px); }
+    .work-cat {
+      font-size: 0.74rem; font-weight: 700; text-transform: uppercase; letter-spacing: 0.06em;
+      color: var(--color-accent); margin-bottom: 8px;
+    }
+    .work-card h3 { font-size: 1.12rem; margin-bottom: 8px; }
+    .work-card p { color: var(--color-text-muted); font-size: 0.91rem; margin: 0; }
+    .local-note {
+      margin-top: 10px; padding: 10px 12px; border-radius: 10px;
+      background: #0F172A; color: #E2E8F0; font-size: 0.8rem;
+    }
+    .local-note code { background: transparent; color: #38BDF8; padding: 0; }
+    .work-link {
+      display: inline-flex; align-items: center; gap: 6px;
+      font-weight: 600; font-size: 0.9rem; color: var(--color-primary);
+    }
+    .work-link:hover { text-decoration: underline; text-underline-offset: 3px; }
+
+    /* How we work */
+    .steps-grid { display: grid; grid-template-columns: 1fr; gap: 18px; }
+    .step-card {
+      background: var(--color-surface); border: 1px solid var(--color-border);
+      border-radius: var(--radius); padding: 22px;
+    }
+    .step-num {
+      display: inline-grid; place-items: center; width: 32px; height: 32px;
+      border-radius: 9px; background: #EFF6FF; color: var(--color-primary);
+      font-weight: 800; font-size: 0.9rem; margin-bottom: 12px;
+    }
+    .step-card h3 { font-size: 1.05rem; margin-bottom: 6px; }
+    .step-card p { color: var(--color-text-muted); font-size: 0.91rem; margin: 0; }
+
+    /* CTA */
+    .cta-box {
+      background: var(--color-dark); color: #F8FAFC; border-radius: 22px;
+      padding: 44px 24px; text-align: center;
+    }
+    .cta-box h2 { font-size: clamp(1.65rem, 3.5vw, 2.35rem); margin-bottom: 12px; }
+    .cta-box p { color: #CBD5E1; max-width: 58ch; margin: 0 auto 24px; }
+    .cta-badges {
+      display: flex; flex-wrap: wrap; justify-content: center; gap: 12px; margin-bottom: 22px;
+    }
+    .platform-pill {
+      display: inline-flex; align-items: center; gap: 8px;
+      padding: 12px 22px; border-radius: 10px; font-weight: 700; font-size: 0.96rem;
+      background: var(--color-primary); color: #FFFFFF;
+    }
+    .platform-pill.alt { background: var(--color-dark-surface); border: 1px solid #334155; color: #F8FAFC; }
+    .cta-fine { font-size: 0.83rem; color: #94A3B8; margin: 0; }
+
+    footer {
+      border-top: 1px solid var(--color-border); padding: 28px 0;
+      color: var(--color-text-muted); font-size: 0.87rem;
+    }
+    .footer-inner {
+      display: flex; flex-direction: column; gap: 10px; align-items: center; text-align: center;
+    }
+
+    @media (min-width: 768px) {
+      .nav-links { display: flex; }
+      .services-grid { grid-template-columns: repeat(3, 1fr); }
+      .portfolio-grid { grid-template-columns: repeat(2, 1fr); }
+      .steps-grid { grid-template-columns: repeat(3, 1fr); }
+      .footer-inner { flex-direction: row; justify-content: space-between; text-align: left; }
+    }
+    @media (min-width: 1024px) {
+      .portfolio-grid { grid-template-columns: repeat(3, 1fr); }
+    }
+  </style>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to main content</a>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="#top">
+        <img src="assets/favicon.svg" alt="" width="32" height="32" />
+        <span>Brightloop Labs</span>
+      </a>
+      <nav class="nav-links" aria-label="Primary navigation">
+        <a href="#services">Services &amp; Pricing</a>
+        <a href="#portfolio">Portfolio</a>
+        <a href="#process">How We Work</a>
+        <a href="#hire">Hire Us</a>
+      </nav>
+      <a class="btn btn-primary btn-sm" href="#hire">Hire on Fiverr / Upwork</a>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="hero" id="top">
+      <div class="container hero-inner">
+        <div class="hero-badge">AI-Assisted Engineering Studio • Worldwide Async Delivery</div>
+        <h1>Smart automation &amp; clean web builds, <span>delivered fast.</span></h1>
+        <p>
+          Brightloop Labs helps businesses worldwide eliminate repetitive data work with Python scripts, launch crisp responsive landing pages in 24–48 hours, and deploy custom AI chatbots grounded in your own docs.
+        </p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#portfolio">Explore 6 Portfolio Demos</a>
+          <a class="btn btn-secondary" href="#services">View Launch Pricing</a>
+        </div>
+        <div class="trust-row">
+          <span><span class="dot-ok">✓</span> Fixed, transparent packages</span>
+          <span><span class="dot-ok">✓</span> Clear text-based async workflow</span>
+          <span><span class="dot-ok">✓</span> Transparent AI use + human QA</span>
+        </div>
+      </div>
+    </section>
+
+    <section id="services">
+      <div class="container">
+        <div class="section-head">
+          <div class="section-kicker">Services &amp; Launch Pricing</div>
+          <h2>Three focused services, zero hidden retainers</h2>
+          <p>Every package includes clean source code, clear README instructions, and verified test runs.</p>
+        </div>
+
+        <div class="services-grid">
+          <article class="service-card flagship">
+            <div class="service-top">
+              <span class="pill pill-flagship">Flagship Service</span>
+            </div>
+            <h3>Python Data Automation</h3>
+            <p>PDF invoices to Excel, CSV cleaning &amp; merging, legal web scraping, and automated Excel reports.</p>
+            <ul class="tier-list">
+              <li><span>Basic <span class="tier-note">(single task script)</span></span><strong>$20</strong></li>
+              <li><span>Standard <span class="tier-note">(multi-file pipeline)</span></span><strong>$50</strong></li>
+              <li><span>Premium <span class="tier-note">(end-to-end automation)</span></span><strong>$120</strong></li>
+            </ul>
+            <a class="btn btn-primary" href="#hire">Order on Fiverr / Upwork</a>
+          </article>
+
+          <article class="service-card">
+            <div class="service-top">
+              <span class="pill">24–48h Delivery</span>
+            </div>
+            <h3>Responsive Landing Pages</h3>
+            <p>Fast, mobile-first static HTML/CSS/JS pages with SEO meta tags, accessibility, and zero bloat.</p>
+            <ul class="tier-list">
+              <li><span>Basic <span class="tier-note">(single-page launch)</span></span><strong>$80</strong></li>
+              <li><span>Standard <span class="tier-note">(full multi-section + JS)</span></span><strong>$120</strong></li>
+              <li><span>Premium <span class="tier-note">(custom brand + extras)</span></span><strong>$180</strong></li>
+            </ul>
+            <a class="btn btn-secondary" href="#hire">Order on Fiverr / Upwork</a>
+          </article>
+
+          <article class="service-card">
+            <div class="service-top">
+              <span class="pill">BYOK Architecture</span>
+            </div>
+            <h3>Website AI Chatbot</h3>
+            <p>Custom embeddable chat widget grounded in your FAQ/docs using your own Gemini or OpenAI API key.</p>
+            <ul class="tier-list">
+              <li><span>Basic <span class="tier-note">(FAQ widget + setup)</span></span><strong>$50</strong></li>
+              <li><span>Standard <span class="tier-note">(multi-doc + custom UI)</span></span><strong>$100</strong></li>
+              <li><span>Premium <span class="tier-note">(full deploy + tuning)</span></span><strong>$180</strong></li>
+            </ul>
+            <a class="btn btn-secondary" href="#hire">Order on Fiverr / Upwork</a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="portfolio-section" id="portfolio">
+      <div class="container">
+        <div class="section-head">
+          <div class="section-kicker">Portfolio Showcase</div>
+          <h2>6 working demos you can inspect right now</h2>
+          <p>Real code, real test outputs, and live static demos—so you know exactly what we deliver.</p>
+        </div>
+
+        <div class="portfolio-grid">
+          <article class="work-card">
+            <div>
+              <div class="work-cat">Python Automation</div>
+              <h3>PDF Invoice to Excel Extractor</h3>
+              <p>Parses structured invoice PDFs into clean, formatted Excel workbooks with totals and line items ready for accounting.</p>
+            </div>
+            <a class="work-link" href="https://github.com/brightloop-lab/brightloop-lab.github.io/tree/main/python-automation/pdf-invoice-to-excel" target="_blank" rel="noopener noreferrer">View project README &amp; code →</a>
+          </article>
+
+          <article class="work-card">
+            <div>
+              <div class="work-cat">Python Automation</div>
+              <h3>Ethical Books Catalog Scraper</h3>
+              <p>Polite, rate-limited scraper that collects product titles, prices, and ratings into clean CSV/Excel datasets.</p>
+            </div>
+            <a class="work-link" href="https://github.com/brightloop-lab/brightloop-lab.github.io/tree/main/python-automation/books-scraper" target="_blank" rel="noopener noreferrer">View project README &amp; code →</a>
+          </article>
+
+          <article class="work-card">
+            <div>
+              <div class="work-cat">Python Automation</div>
+              <h3>Automated Excel Report Generator</h3>
+              <p>Cleans and merges raw CSV exports into executive-ready multi-sheet Excel reports with summary KPIs and charts.</p>
+            </div>
+            <a class="work-link" href="https://github.com/brightloop-lab/brightloop-lab.github.io/tree/main/python-automation/excel-report-automation" target="_blank" rel="noopener noreferrer">View project README &amp; code →</a>
+          </article>
+
+          <article class="work-card">
+            <div>
+              <div class="work-cat">Landing Page Demo</div>
+              <h3>PulseMetric — SaaS Startup</h3>
+              <p>Dark-mode B2B SaaS landing page with interactive monthly/annual pricing toggle, SVG dashboard preview, and accessible FAQ.</p>
+            </div>
+            <a class="work-link" href="landing-pages/saas-startup/index.html">Open live landing page demo →</a>
+          </article>
+
+          <article class="work-card">
+            <div>
+              <div class="work-cat">Landing Page Demo</div>
+              <h3>Elena Vance — Executive Coach</h3>
+              <p>Warm editorial landing page for consultants and coaches featuring serif typography, package comparison, and FAQ accordion.</p>
+            </div>
+            <a class="work-link" href="landing-pages/coach/index.html">Open live landing page demo →</a>
+          </article>
+
+          <article class="work-card">
+            <div>
+              <div class="work-cat">Website AI Chatbot</div>
+              <h3>NordicRoast BYOK AI Chatbot</h3>
+              <p>Zero-dependency Node.js backend + embeddable floating widget grounded in <code>knowledge.md</code>. Supports live Gemini API or instant local Mock Mode.</p>
+              <div class="local-note">
+                Run live demo locally: <code>node portfolio/ai-chatbot/server.js</code> → <code>http://localhost:3000</code>
+              </div>
+            </div>
+            <a class="work-link" href="https://github.com/brightloop-lab/brightloop-lab.github.io/tree/main/ai-chatbot" target="_blank" rel="noopener noreferrer">Read setup guide &amp; API docs →</a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="process">
+      <div class="container">
+        <div class="section-head">
+          <div class="section-kicker">How We Work</div>
+          <h2>Async, transparent, and built for speed</h2>
+          <p>No time-zone scheduling headaches—every project runs smoothly through structured written milestones.</p>
+        </div>
+        <div class="steps-grid">
+          <article class="step-card">
+            <div class="step-num">1</div>
+            <h3>Share Your Sample &amp; Goal</h3>
+            <p>Send a sample file, website reference, or FAQ document via Fiverr or Upwork messages. We confirm exact scope and fixed price upfront.</p>
+          </article>
+          <article class="step-card">
+            <div class="step-num">2</div>
+            <h3>AI-Assisted Build + Human QA</h3>
+            <p>We transparently use AI engineering tools to accelerate development, then manually test every script, layout, and edge case.</p>
+          </article>
+          <article class="step-card">
+            <div class="step-num">3</div>
+            <h3>Clean Handoff &amp; Docs</h3>
+            <p>You receive full source code, step-by-step run instructions, and revision support—all protected under Fiverr or Upwork escrow.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="hire">
+      <div class="container">
+        <div class="cta-box">
+          <h2>Ready to automate a workflow or launch your page?</h2>
+          <p>
+            All orders, messaging, and secure payments are handled exclusively on-platform for mutual protection.
+          </p>
+          <div class="cta-badges">
+            <span class="platform-pill">Hire us on Fiverr / Upwork</span>
+            <a class="platform-pill alt" href="#portfolio">Review Portfolio Samples</a>
+          </div>
+          <p class="cta-fine">
+            We communicate in clear written English (async, no calls required) and respond quickly across global time zones.
+          </p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container footer-inner">
+      <div>
+        <strong>Brightloop Labs</strong> — Smart automation &amp; clean web builds, delivered fast.
+      </div>
+      <div>
+        All demo brands on this showcase are fictional portfolio samples.
+      </div>
+    </div>
+  </footer>
+</body>
+</html>

@@ -1,0 +1,5 @@
+TransactionID,Sale_Date,Region,Category,Product,units,unit_cost
+ORD-3001,03/04/2026,  apac ,Automation,Monthly Report Generator,3,$210.00
+ORD-3002,12-Mar-2026,APAC,SaaS,Workflow Pro Plan,6,$99.00
+ORD-3003,2026-03-21,  apac  ,Training,Python for Finance Bootcamp,2,$420.00
+ORD-3004,2026/03/28,APAC,Consulting,ERP CSV Integration,1,$980.00

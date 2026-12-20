@@ -1,0 +1,476 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Elena Vance — Executive &amp; Career Leadership Coach | Demo by Brightloop Labs</title>
+  <meta name="description" content="1:1 executive coaching for tech leaders, engineering managers, and founders navigating high-stakes growth. Responsive landing page demo by Brightloop Labs." />
+  <meta property="og:title" content="Elena Vance Coaching — Executive Leadership (Demo by Brightloop Labs)" />
+  <meta property="og:description" content="Structured leadership coaching for senior managers and founders. Editorial landing page demo by Brightloop Labs." />
+  <meta property="og:type" content="website" />
+  <meta name="theme-color" content="#FAF7F2" />
+  <link rel="icon" type="image/svg+xml" href="../../assets/favicon.svg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Fraunces:opsz,wght@9..144,600;9..144,700&display=swap" rel="stylesheet" />
+  <style>
+    :root {
+      --bg: #FAF7F2;
+      --surface: #FFFFFF;
+      --surface-warm: #F2EBE1;
+      --ink: #1B3B2B;
+      --ink-soft: #4A5D52;
+      --accent: #C86D44;
+      --accent-dark: #A95530;
+      --border: #E4DACB;
+      --radius: 18px;
+      --max-w: 1100px;
+    }
+
+    *, *::before, *::after { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body {
+      margin: 0;
+      font-family: 'DM Sans', system-ui, -apple-system, sans-serif;
+      background: var(--bg);
+      color: var(--ink);
+      line-height: 1.65;
+      overflow-x: hidden;
+    }
+
+    h1, h2, h3 {
+      font-family: 'Fraunces', Georgia, serif;
+      line-height: 1.18;
+      margin: 0;
+      font-weight: 700;
+    }
+    a { color: inherit; text-decoration: none; }
+    img { max-width: 100%; height: auto; display: block; }
+
+    .skip-link {
+      position: absolute; left: -9999px; top: 8px;
+      background: var(--ink); color: #fff; padding: 10px 16px; border-radius: 8px; z-index: 100;
+    }
+    .skip-link:focus { left: 12px; }
+
+    .container { width: 100%; max-width: var(--max-w); margin: 0 auto; padding: 0 20px; }
+
+    /* Demo Banner */
+    .demo-banner {
+      background: var(--ink); color: #F4EFE7; font-size: 0.85rem;
+      padding: 10px 16px; text-align: center;
+    }
+    .demo-banner a {
+      color: #F4B99B; font-weight: 600; text-decoration: underline; text-underline-offset: 3px; margin-left: 8px;
+    }
+
+    /* Header */
+    .site-header {
+      position: sticky; top: 0; z-index: 40;
+      background: rgba(250, 247, 242, 0.92); backdrop-filter: blur(10px);
+      border-bottom: 1px solid var(--border);
+    }
+    .header-inner {
+      display: flex; align-items: center; justify-content: space-between; min-height: 70px; gap: 16px;
+    }
+    .brand { font-family: 'Fraunces', Georgia, serif; font-size: 1.25rem; font-weight: 700; }
+    .brand span { color: var(--accent); }
+    .nav-links { display: none; gap: 28px; color: var(--ink-soft); font-size: 0.94rem; font-weight: 500; }
+    .nav-links a:hover { color: var(--ink); }
+
+    .btn {
+      display: inline-flex; align-items: center; justify-content: center; gap: 8px;
+      padding: 13px 22px; border-radius: 999px; font-weight: 600; font-size: 0.94rem;
+      border: 1px solid transparent; cursor: pointer; transition: background 0.15s ease, transform 0.15s ease;
+    }
+    .btn:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+    .btn-primary { background: var(--ink); color: #FAF7F2; }
+    .btn-primary:hover { background: #132B1F; transform: translateY(-1px); }
+    .btn-accent { background: var(--accent); color: #fff; }
+    .btn-accent:hover { background: var(--accent-dark); transform: translateY(-1px); }
+    .btn-outline { background: transparent; border-color: var(--ink); color: var(--ink); }
+    .btn-outline:hover { background: rgba(27, 59, 43, 0.06); }
+    .btn-sm { padding: 9px 18px; font-size: 0.86rem; }
+
+    /* Hero */
+    .hero { padding: 52px 0 68px; }
+    .hero-grid { display: grid; gap: 40px; align-items: center; }
+    .kicker {
+      color: var(--accent); font-size: 0.8rem; font-weight: 700;
+      text-transform: uppercase; letter-spacing: 0.1em; margin-bottom: 14px;
+    }
+    .hero h1 { font-size: clamp(2.1rem, 5vw, 3.4rem); margin-bottom: 18px; }
+    .hero p { color: var(--ink-soft); font-size: 1.06rem; margin: 0 0 28px; max-width: 52ch; }
+    .hero-actions { display: flex; flex-wrap: wrap; gap: 12px; margin-bottom: 28px; }
+    .metrics-strip {
+      display: grid; grid-template-columns: repeat(3, 1fr); gap: 12px;
+      padding-top: 22px; border-top: 1px solid var(--border);
+    }
+    .metrics-strip strong { font-family: 'Fraunces', Georgia, serif; font-size: 1.45rem; display: block; }
+    .metrics-strip span { font-size: 0.8rem; color: var(--ink-soft); }
+    .hero-art { max-width: 440px; margin: 0 auto; }
+
+    /* Sections */
+    section { padding: 64px 0; }
+    .section-warm { background: var(--surface-warm); }
+    .section-head { max-width: 620px; margin-bottom: 40px; }
+    .section-head.center { margin: 0 auto 44px; text-align: center; }
+    .section-head h2 { font-size: clamp(1.7rem, 3.6vw, 2.45rem); margin-bottom: 12px; }
+    .section-head p { color: var(--ink-soft); margin: 0; }
+
+    /* Services / Pillars */
+    .pillars-grid { display: grid; grid-template-columns: 1fr; gap: 20px; }
+    .pillar-card {
+      background: var(--surface); border: 1px solid var(--border); border-radius: var(--radius);
+      padding: 28px;
+    }
+    .pillar-num {
+      font-family: 'Fraunces', Georgia, serif; font-size: 1.2rem; color: var(--accent); margin-bottom: 12px;
+    }
+    .pillar-card h3 { font-size: 1.22rem; margin-bottom: 10px; }
+    .pillar-card p { color: var(--ink-soft); margin: 0; font-size: 0.95rem; }
+
+    /* Pricing */
+    .pricing-grid { display: grid; grid-template-columns: 1fr; gap: 22px; }
+    .package-card {
+      background: var(--surface); border: 1px solid var(--border); border-radius: var(--radius);
+      padding: 30px; display: flex; flex-direction: column;
+    }
+    .package-card.featured {
+      background: var(--ink); color: #FAF7F2; border-color: var(--ink);
+    }
+    .package-card.featured .package-sub,
+    .package-card.featured .package-list { color: #D4DFD8; }
+    .package-tag {
+      align-self: flex-start; font-size: 0.74rem; font-weight: 700; letter-spacing: 0.06em;
+      text-transform: uppercase; padding: 4px 10px; border-radius: 999px;
+      background: rgba(200, 109, 68, 0.16); color: var(--accent); margin-bottom: 14px;
+    }
+    .package-card.featured .package-tag { background: rgba(244, 185, 155, 0.18); color: #F4B99B; }
+    .package-price { font-family: 'Fraunces', Georgia, serif; font-size: 2.2rem; margin: 12px 0 6px; }
+    .package-sub { color: var(--ink-soft); font-size: 0.92rem; margin: 0 0 22px; }
+    .package-list {
+      list-style: none; padding: 0; margin: 0 0 28px; display: grid; gap: 10px; flex: 1; font-size: 0.93rem;
+    }
+    .package-list li { display: flex; gap: 10px; }
+    .package-list li::before { content: "•"; color: var(--accent); font-weight: 900; }
+
+    /* Testimonials */
+    .testimonials-grid { display: grid; grid-template-columns: 1fr; gap: 20px; }
+    .quote-card {
+      background: var(--surface); border: 1px solid var(--border); border-radius: var(--radius);
+      padding: 26px; display: flex; flex-direction: column; justify-content: space-between; gap: 18px;
+    }
+    .sample-pill {
+      align-self: flex-start; font-size: 0.72rem; font-weight: 700;
+      background: #FDECE4; color: var(--accent-dark); padding: 3px 10px; border-radius: 999px;
+    }
+    .quote-card blockquote { margin: 0; font-size: 0.98rem; color: var(--ink); }
+    .quote-author strong { display: block; font-size: 0.92rem; }
+    .quote-author span { font-size: 0.84rem; color: var(--ink-soft); }
+
+    /* FAQ */
+    .faq-list { max-width: 760px; margin: 0 auto; display: grid; gap: 12px; }
+    .faq-item {
+      background: var(--surface); border: 1px solid var(--border); border-radius: 14px; overflow: hidden;
+    }
+    .faq-trigger {
+      width: 100%; background: transparent; border: none; color: var(--ink);
+      padding: 18px 22px; text-align: left; font-family: inherit; font-size: 1rem; font-weight: 600;
+      display: flex; justify-content: space-between; align-items: center; gap: 14px; cursor: pointer;
+    }
+    .faq-trigger:focus-visible { outline: 2px solid var(--accent); outline-offset: -2px; }
+    .faq-plus { color: var(--accent); font-size: 1.3rem; transition: transform 0.2s ease; }
+    .faq-trigger[aria-expanded="true"] .faq-plus { transform: rotate(45deg); }
+    .faq-panel { padding: 0 22px 18px; color: var(--ink-soft); font-size: 0.94rem; }
+    .faq-panel[hidden] { display: none; }
+
+    /* CTA */
+    .cta-panel {
+      background: var(--ink); color: #FAF7F2; border-radius: 26px;
+      padding: 44px 26px; text-align: center;
+    }
+    .cta-panel h2 { font-size: clamp(1.7rem, 3.6vw, 2.4rem); margin-bottom: 12px; }
+    .cta-panel p { color: #D4DFD8; max-width: 52ch; margin: 0 auto 26px; }
+    .cta-actions { display: flex; flex-wrap: wrap; gap: 12px; justify-content: center; }
+
+    footer {
+      border-top: 1px solid var(--border); padding: 32px 0; color: var(--ink-soft); font-size: 0.88rem;
+    }
+    .footer-inner {
+      display: flex; flex-direction: column; gap: 12px; align-items: center; text-align: center;
+    }
+    .footer-links { display: flex; flex-wrap: wrap; gap: 18px; justify-content: center; }
+    .footer-links a:hover { color: var(--ink); text-decoration: underline; }
+
+    @media (min-width: 768px) {
+      .nav-links { display: flex; }
+      .pillars-grid { grid-template-columns: repeat(3, 1fr); }
+      .pricing-grid { grid-template-columns: repeat(3, 1fr); }
+      .testimonials-grid { grid-template-columns: repeat(3, 1fr); }
+      .footer-inner { flex-direction: row; justify-content: space-between; text-align: left; }
+    }
+    @media (min-width: 920px) {
+      .hero { padding: 72px 0 84px; }
+      .hero-grid { grid-template-columns: 1.1fr 0.9fr; }
+    }
+  </style>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to main content</a>
+
+  <div class="demo-banner" role="region" aria-label="Portfolio demo notice">
+    <strong>Demo by Brightloop Labs</strong> — Fictional executive coach landing page showcase.
+    <a href="../../index.html">← Back to Brightloop Labs Portfolio</a>
+  </div>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="#top">Elena Vance<span>.</span></a>
+      <nav class="nav-links" aria-label="Primary navigation">
+        <a href="#services">Approach</a>
+        <a href="#packages">Packages</a>
+        <a href="#stories">Client Stories</a>
+        <a href="#faq">FAQ</a>
+      </nav>
+      <a class="btn btn-primary btn-sm" href="#cta">Book Intro Session</a>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="hero" id="top">
+      <div class="container hero-grid">
+        <div>
+          <div class="kicker">Executive &amp; Career Leadership Coaching</div>
+          <h1>Lead with calm clarity through every stage of growth.</h1>
+          <p>
+            I partner with engineering leaders, product directors, and first-time founders to sharpen strategic communication, navigate high-stakes transitions, and build teams that thrive without burnout.
+          </p>
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="#packages">Explore Coaching Packages</a>
+            <a class="btn btn-outline" href="#services">How It Works</a>
+          </div>
+          <div class="metrics-strip" aria-label="Sample coaching highlights">
+            <div>
+              <strong>140+</strong>
+              <span>Leaders coached (sample)</span>
+            </div>
+            <div>
+              <strong>12 yrs</strong>
+              <span>Tech leadership background</span>
+            </div>
+            <div>
+              <strong>100%</strong>
+              <span>Confidential &amp; tailored</span>
+            </div>
+          </div>
+        </div>
+        <div class="hero-art">
+          <img src="../../assets/coach-portrait.svg" alt="Editorial illustration representing Elena Vance executive leadership coaching" width="480" height="540" />
+        </div>
+      </div>
+    </section>
+
+    <section class="section-warm" id="services">
+      <div class="container">
+        <div class="section-head">
+          <div class="kicker">Coaching Focus</div>
+          <h2>Practical frameworks, never generic pep talks</h2>
+          <p>Every engagement starts with a clear leadership baseline and measurable 90-day outcomes.</p>
+        </div>
+        <div class="pillars-grid">
+          <article class="pillar-card">
+            <div class="pillar-num">01</div>
+            <h3>Executive Presence &amp; Influence</h3>
+            <p>Communicate strategy crisply to boards, founders, and cross-functional peers so your initiatives earn buy-in quickly.</p>
+          </article>
+          <article class="pillar-card">
+            <div class="pillar-num">02</div>
+            <h3>Scaling Teams Without Burnout</h3>
+            <p>Shift from hands-on problem solver to multiplier—designing delegation habits, accountability loops, and healthy boundaries.</p>
+          </article>
+          <article class="pillar-card">
+            <div class="pillar-num">03</div>
+            <h3>Career Pivots &amp; Promotions</h3>
+            <p>Prepare for Director, VP, or Staff transitions with structured narrative positioning, mock executive reviews, and negotiation prep.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="packages">
+      <div class="container">
+        <div class="section-head center">
+          <div class="kicker">Coaching Packages</div>
+          <h2>Transparent retainers tailored to your pace</h2>
+          <p>Sample coaching tiers designed for clarity and high conversion.</p>
+        </div>
+        <div class="pricing-grid">
+          <article class="package-card">
+            <span class="package-tag">Sprint</span>
+            <h3>Clarity Intensive</h3>
+            <div class="package-price">$450</div>
+            <p class="package-sub">Single 90-minute deep dive + 30-day action plan.</p>
+            <ul class="package-list">
+              <li>Pre-session leadership diagnostic</li>
+              <li>90-minute structured strategy workshop</li>
+              <li>Written 30-day decision roadmap</li>
+              <li>1 async follow-up review</li>
+            </ul>
+            <a class="btn btn-outline" href="#cta">Select Intensive</a>
+          </article>
+
+          <article class="package-card featured">
+            <span class="package-tag">Most Chosen</span>
+            <h3>Executive Partner</h3>
+            <div class="package-price">$1,200<span style="font-size:0.95rem;font-family:'DM Sans',sans-serif;">/mo</span></div>
+            <p class="package-sub">Ongoing 1:1 coaching for Directors, VPs, and Founders.</p>
+            <ul class="package-list">
+              <li>Two 60-minute coaching sessions monthly</li>
+              <li>Async text check-ins between sessions</li>
+              <li>Board deck &amp; high-stakes memo review</li>
+              <li>Quarterly stakeholder feedback debrief</li>
+            </ul>
+            <a class="btn btn-accent" href="#cta">Apply for Partner</a>
+          </article>
+
+          <article class="package-card">
+            <span class="package-tag">6 Months</span>
+            <h3>Transition Accelerator</h3>
+            <div class="package-price">$5,800</div>
+            <p class="package-sub">Comprehensive support for a new executive role.</p>
+            <ul class="package-list">
+              <li>First-90-days leadership architecture</li>
+              <li>12 private 1:1 sessions over 6 months</li>
+              <li>360-degree peer interview synthesis</li>
+              <li>Custom team offsites &amp; charter templates</li>
+            </ul>
+            <a class="btn btn-outline" href="#cta">Select Accelerator</a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section-warm" id="stories">
+      <div class="container">
+        <div class="section-head center">
+          <div class="kicker">Client Stories</div>
+          <h2>What leaders say after 90 days</h2>
+          <p>Fictional sample testimonials illustrating social proof layout for a coaching brand.</p>
+        </div>
+        <div class="testimonials-grid">
+          <article class="quote-card">
+            <span class="sample-pill">Sample Testimonial</span>
+            <blockquote>“Elena helped me step out of day-to-day firefighting and lead our 40-person org with a clear quarterly rhythm. My first board presentation went smoother than I imagined.”</blockquote>
+            <div class="quote-author">
+              <strong>Marcus Chen (Fictional)</strong>
+              <span>VP of Engineering, Series B SaaS</span>
+            </div>
+          </article>
+          <article class="quote-card">
+            <span class="sample-pill">Sample Testimonial</span>
+            <blockquote>“Zero fluff. Every session ended with two concrete experiments I could run that same week. Within four months I stepped into the Head of Product role.”</blockquote>
+            <div class="quote-author">
+              <strong>Hannah Morales (Fictional)</strong>
+              <span>Head of Product, FinTech</span>
+            </div>
+          </article>
+          <article class="quote-card">
+            <span class="sample-pill">Sample Testimonial</span>
+            <blockquote>“Having a calm, confidential sounding board changed how I make hard hiring and strategy calls as a solo founder.”</blockquote>
+            <div class="quote-author">
+              <strong>David Okafor (Fictional)</strong>
+              <span>Founder, RemoteOps</span>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="faq">
+      <div class="container">
+        <div class="section-head center">
+          <div class="kicker">FAQ</div>
+          <h2>Common questions</h2>
+          <p>Everything you need to know before starting a coaching engagement.</p>
+        </div>
+        <div class="faq-list">
+          <div class="faq-item">
+            <button class="faq-trigger" type="button" aria-expanded="true" aria-controls="cfaq-1" id="cfaq-btn-1">
+              <span>Who is this coaching best suited for?</span>
+              <span class="faq-plus" aria-hidden="true">+</span>
+            </button>
+            <div class="faq-panel" id="cfaq-1" role="region" aria-labelledby="cfaq-btn-1">
+              Engineering managers, product leaders, senior directors, and startup founders who want practical, structured leadership support rather than abstract theory.
+            </div>
+          </div>
+          <div class="faq-item">
+            <button class="faq-trigger" type="button" aria-expanded="false" aria-controls="cfaq-2" id="cfaq-btn-2">
+              <span>Can my company sponsor the coaching retainer?</span>
+              <span class="faq-plus" aria-hidden="true">+</span>
+            </button>
+            <div class="faq-panel" id="cfaq-2" role="region" aria-labelledby="cfaq-btn-2" hidden>
+              Yes. Many clients use their annual Learning &amp; Development or executive coaching budget, and standard corporate invoices are provided.
+            </div>
+          </div>
+          <div class="faq-item">
+            <button class="faq-trigger" type="button" aria-expanded="false" aria-controls="cfaq-3" id="cfaq-btn-3">
+              <span>Is everything discussed strictly confidential?</span>
+              <span class="faq-plus" aria-hidden="true">+</span>
+            </button>
+            <div class="faq-panel" id="cfaq-3" role="region" aria-labelledby="cfaq-btn-3" hidden>
+              Absolutely. Even when an employer sponsors the engagement, session notes and discussions remain 100% confidential between coach and client.
+            </div>
+          </div>
+          <div class="faq-item">
+            <button class="faq-trigger" type="button" aria-expanded="false" aria-controls="cfaq-4" id="cfaq-btn-4">
+              <span>Is Elena Vance a real coach?</span>
+              <span class="faq-plus" aria-hidden="true">+</span>
+            </button>
+            <div class="faq-panel" id="cfaq-4" role="region" aria-labelledby="cfaq-btn-4" hidden>
+              No—Elena Vance is a fictional persona created by Brightloop Labs to showcase an editorial, warm-toned landing page for consultants, coaches, and solo experts.
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="cta">
+      <div class="container">
+        <div class="cta-panel">
+          <h2>Need a warm, editorial landing page for your coaching or consulting brand?</h2>
+          <p>Brightloop Labs delivers fast, mobile-first static landing pages in 24–48 hours—ready for GitHub Pages, Netlify, or your own host.</p>
+          <div class="cta-actions">
+            <a class="btn btn-accent" href="../../index.html#services">View Brightloop Labs Packages</a>
+            <a class="btn btn-outline" style="border-color:#FAF7F2; color:#FAF7F2;" href="../../index.html#hire">Hire Us on Fiverr / Upwork</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container footer-inner">
+      <div>
+        <strong>Elena Vance Coaching (Fictional Demo)</strong> — Portfolio showcase by <strong>Brightloop Labs</strong>.
+      </div>
+      <div class="footer-links">
+        <a href="../../index.html">Brightloop Labs Portfolio</a>
+        <a href="../saas-startup/index.html">View SaaS Landing Page Demo</a>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    const triggers = document.querySelectorAll('.faq-trigger');
+    triggers.forEach((btn) => {
+      btn.addEventListener('click', () => {
+        const isOpen = btn.getAttribute('aria-expanded') === 'true';
+        const panel = document.getElementById(btn.getAttribute('aria-controls'));
+        btn.setAttribute('aria-expanded', String(!isOpen));
+        if (panel) panel.hidden = isOpen;
+      });
+    });
+  </script>
+</body>
+</html>

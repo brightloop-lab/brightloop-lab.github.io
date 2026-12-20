@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none">
+  <rect width="64" height="64" rx="16" fill="#0F172A"/>
+  <path d="M22 32C22 25.3726 27.3726 20 34 20H40C44.4183 20 48 23.5817 48 28C48 32.4183 44.4183 36 40 36H24C19.5817 36 16 39.5817 16 44C16 48.4183 19.5817 52 24 52H34C40.6274 52 46 46.6274 46 40" stroke="url(#bl_grad)" stroke-width="5" stroke-linecap="round"/>
+  <circle cx="46" cy="20" r="4" fill="#10B981"/>
+  <defs>
+    <linearGradient id="bl_grad" x1="16" y1="20" x2="48" y2="52" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#2563EB"/>
+      <stop offset="1" stop-color="#06B6D4"/>
+    </linearGradient>
+  </defs>
+</svg>

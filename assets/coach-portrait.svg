@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 540" fill="none">
+  <defs>
+    <linearGradient id="arch" x1="40" y1="30" x2="440" y2="510" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#E7DDD0"/>
+      <stop offset="1" stop-color="#D7C7B2"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="120" y1="120" x2="360" y2="420" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#1B3B2B"/>
+      <stop offset="1" stop-color="#2C5A43"/>
+    </linearGradient>
+  </defs>
+  <rect width="480" height="540" rx="28" fill="#F2EBE1"/>
+  <path d="M56 260C56 149.543 145.543 60 256 60H264C352.366 60 424 131.634 424 220V480H56V260Z" fill="url(#arch)"/>
+  <!-- Abstract editorial portrait & botanical motif -->
+  <circle cx="240" cy="206" r="66" fill="#C86D44" opacity="0.18"/>
+  <circle cx="240" cy="206" r="46" fill="#1B3B2B"/>
+  <path d="M132 456C132 370 180 316 240 316C300 316 348 370 348 456V480H132V456Z" fill="url(#accent)"/>
+  <!-- Editorial lines & geometric badge -->
+  <circle cx="372" cy="128" r="38" fill="#FAF7F2" stroke="#C86D44" stroke-width="2"/>
+  <text x="372" y="124" fill="#1B3B2B" font-family="Georgia, serif" font-size="14" font-weight="700" text-anchor="middle">12+</text>
+  <text x="372" y="140" fill="#6B5E51" font-family="system-ui, sans-serif" font-size="9" font-weight="600" text-anchor="middle">YRS EXEC</text>
+  <!-- Bottom card -->
+  <rect x="32" y="408" width="236" height="92" rx="16" fill="#FAF7F2" stroke="#E2D7C8"/>
+  <text x="52" y="438" fill="#C86D44" font-family="system-ui, sans-serif" font-size="10" font-weight="700" letter-spacing="1.2">LEADERSHIP CLARITY</text>
+  <text x="52" y="462" fill="#1B3B2B" font-family="Georgia, serif" font-size="16" font-weight="700">Calm, decisive execution</text>
+  <text x="52" y="482" fill="#6B5E51" font-family="system-ui, sans-serif" font-size="12">Sample editorial visual</text>
+</svg>

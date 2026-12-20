@@ -1,0 +1,6 @@
+order_id,date,region,category,product,Quantity,Price
+ORD-2001,11-Jan-2026,  europe ,Automation,  Catalog Scraper Script ,2,$280.00
+ORD-2002,2026/01/27,Europe,SaaS,Workflow Starter Plan,5,$49.00
+ORD-2003,09-Feb-2026,  EUROPE ,Training,Team Excel Workshop,1,$650.00
+ORD-2004,2026-02-18,Europe,Consulting,BI Dashboard Migration,1,"$1,400.00"
+ORD-2001,2026-01-11,Europe,Automation,Catalog Scraper Script,2,280.00
