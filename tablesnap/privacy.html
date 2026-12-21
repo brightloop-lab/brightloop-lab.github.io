@@ -1,0 +1,222 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Privacy Policy — TableSnap</title>
+  <meta name="description" content="Privacy Policy for the TableSnap Chrome and Microsoft Edge extension. 100% local table and list extraction with zero tracking or data collection." />
+  <meta name="theme-color" content="#0B1120" />
+  <style>
+    :root {
+      --bg-dark: #0B1120;
+      --bg-light: #F8FAFC;
+      --surface: #FFFFFF;
+      --border: #E2E8F0;
+      --text-main: #0F172A;
+      --text-muted: #475569;
+      --emerald: #10B981;
+      --emerald-dark: #059669;
+      --max-w: 840px;
+    }
+    *, *::before, *::after { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+      background: var(--bg-light);
+      color: var(--text-main);
+      line-height: 1.7;
+      -webkit-font-smoothing: antialiased;
+    }
+    a { color: var(--emerald-dark); }
+    code {
+      font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+      font-size: 0.88em;
+      background: #EEF2F7;
+      color: #0F172A;
+      padding: 2px 6px;
+      border-radius: 5px;
+    }
+    .topbar {
+      background: var(--bg-dark);
+      color: #F8FAFC;
+      border-bottom: 1px solid #1E293B;
+      padding: 16px 20px;
+    }
+    .topbar-inner {
+      max-width: var(--max-w);
+      margin: 0 auto;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+    }
+    .topbar a { color: #CBD5E1; text-decoration: none; font-weight: 600; font-size: 0.92rem; }
+    .topbar a:hover { color: #FFFFFF; }
+    .brand { color: #FFFFFF !important; font-weight: 800 !important; font-size: 1.05rem !important; }
+
+    main {
+      max-width: var(--max-w);
+      margin: 40px auto 72px;
+      padding: 0 20px;
+    }
+    .doc {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 18px;
+      padding: 36px 28px;
+      box-shadow: 0 6px 24px rgba(15, 23, 42, 0.04);
+    }
+    h1 { margin: 0 0 8px; font-size: clamp(1.75rem, 3.5vw, 2.25rem); letter-spacing: -0.02em; }
+    .updated { color: var(--text-muted); font-size: 0.92rem; margin: 0 0 24px; }
+    .summary-box {
+      background: #ECFDF5;
+      border: 1px solid #A7F3D0;
+      border-radius: 12px;
+      padding: 18px 20px;
+      margin-bottom: 28px;
+    }
+    .summary-box strong { color: #065F46; }
+    .summary-box ul { margin: 8px 0 0; padding-left: 20px; color: #064E3B; }
+    h2 {
+      margin: 30px 0 10px;
+      font-size: 1.25rem;
+      padding-top: 12px;
+      border-top: 1px solid var(--border);
+    }
+    p { margin: 0 0 14px; color: var(--text-muted); }
+    ul { margin: 0 0 14px; padding-left: 22px; color: var(--text-muted); }
+    li { margin-bottom: 8px; }
+    .perm-table {
+      width: 100%;
+      border-collapse: collapse;
+      margin: 14px 0 20px;
+      font-size: 0.93rem;
+    }
+    .perm-table th, .perm-table td {
+      text-align: left;
+      padding: 12px 14px;
+      border: 1px solid var(--border);
+      vertical-align: top;
+    }
+    .perm-table th { background: #F1F5F9; color: var(--text-main); }
+    .perm-table td { color: var(--text-muted); }
+    footer {
+      text-align: center;
+      color: var(--text-muted);
+      font-size: 0.88rem;
+      margin-top: 28px;
+    }
+    @media (min-width: 640px) {
+      .doc { padding: 44px 48px; }
+    }
+  </style>
+</head>
+<body>
+  <header class="topbar">
+    <div class="topbar-inner">
+      <a class="brand" href="./index.html">TableSnap</a>
+      <a href="./index.html">&larr; Back to TableSnap Home</a>
+    </div>
+  </header>
+
+  <main>
+    <article class="doc">
+      <h1>Privacy Policy for TableSnap</h1>
+      <p class="updated">Effective Date: December 21, 2026 &nbsp;•&nbsp; Product: TableSnap Browser Extension (Chrome &amp; Microsoft Edge)</p>
+
+      <div class="summary-box">
+        <strong>Plain-English Summary</strong>
+        <ul>
+          <li>All table detection, list picking, data cleanup, and file exports (CSV, TSV, Markdown, and Excel <code>.xlsx</code>) run <strong>100% locally inside your browser</strong>.</li>
+          <li>TableSnap does <strong>not</strong> collect, transmit, store, or sell your browsing history, webpage contents, or extracted table data on any server.</li>
+          <li>TableSnap contains <strong>zero analytics, zero telemetry, zero advertising trackers, and zero remote code</strong>.</li>
+          <li>The <strong>only</strong> external network request is optional Pro license activation, validation, or deactivation sent directly to <code>https://api.lemonsqueezy.com</code> if you voluntarily enter a Lemon Squeezy Pro license key.</li>
+        </ul>
+      </div>
+
+      <h2>1. Local-Only Data Processing</h2>
+      <p>
+        TableSnap is designed as a local-first browser utility. When you click the TableSnap toolbar icon to open the compact 360px Dropdown Popup on a webpage, all HTML table parsing, Smart List Picker DOM inspection, whitespace normalization, column filtering, row deduplication, and file generation (CSV, TSV for Google Sheets, Markdown, and native Excel <code>.xlsx</code>) happen entirely within your local browser session.
+      </p>
+      <p>
+        Brightloop Labs does not operate a backend server for TableSnap and has no technical ability to view, access, log, or collect any webpage you visit or any table you extract.
+      </p>
+
+      <h2>2. Data We Do NOT Collect</h2>
+      <ul>
+        <li>We do <strong>not</strong> collect browsing history, URLs visited, or tab activity.</li>
+        <li>We do <strong>not</strong> collect, transmit, or store extracted table contents, clipboard contents, or downloaded files.</li>
+        <li>We do <strong>not</strong> collect personal identifiers, IP addresses, device fingerprints, or usage analytics.</li>
+        <li>We do <strong>not</strong> sell, rent, or transfer user data to third parties for advertising, profiling, or creditworthiness purposes.</li>
+      </ul>
+
+      <h2>3. Optional Pro License Verification (Lemon Squeezy)</h2>
+      <p>
+        Using the Free features of TableSnap requires zero network requests and no account. If you choose to purchase TableSnap Pro and enter a license key inside the Dropdown Popup's Pro license section, TableSnap sends a direct HTTPS request to Lemon Squeezy's License API at <code>https://api.lemonsqueezy.com</code> solely to activate, validate, or deactivate that license key.
+      </p>
+      <p>
+        Only the license key and a local browser instance label/ID are transmitted to Lemon Squeezy for license verification. No webpage data or table data is ever included in license requests. Payment checkout and billing are handled directly by Lemon Squeezy under <a href="https://www.lemonsqueezy.com/privacy" target="_blank" rel="noopener noreferrer">Lemon Squeezy's Privacy Policy</a>.
+      </p>
+
+      <h2>4. Browser Permissions Explained</h2>
+      <p>
+        TableSnap follows the principle of least privilege and requests only 4 minimal browser permissions plus a single optional host permission strictly required for its single purpose:
+      </p>
+      <table class="perm-table">
+        <thead>
+          <tr>
+            <th>Permission</th>
+            <th>Why TableSnap Needs It</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td><code>activeTab</code></td>
+            <td>Grants temporary access to the currently active tab only after you click the TableSnap toolbar icon to open the Dropdown Popup. TableSnap never reads pages in the background.</td>
+          </tr>
+          <tr>
+            <td><code>scripting</code></td>
+            <td>Injects TableSnap's local table-extraction, visual highlight overlay, and interactive Smart List Picker script (including its on-page confirmation toast) into the active tab when you scan tables or capture a list.</td>
+          </tr>
+          <tr>
+            <td><code>storage</code></td>
+            <td>Stores your local export preferences (UTF-8 BOM, trim whitespace, deduplication), captured Smart List Picker data, your locally appended multi-page table workspace, and your Pro license validation status inside <code>chrome.storage.local</code> on your device.</td>
+          </tr>
+          <tr>
+            <td><code>downloads</code></td>
+            <td>Saves exported Excel (<code>.xlsx</code>) and CSV (<code>.csv</code>) files generated locally in your browser directly to your local Downloads folder when you click an export action in the toolbar popup.</td>
+          </tr>
+          <tr>
+            <td><code>https://api.lemonsqueezy.com/*</code></td>
+            <td>Host permission used exclusively for optional Pro license activation, validation, and deactivation when you enter a license key.</td>
+          </tr>
+        </tbody>
+      </table>
+
+      <h2>5. Data Storage &amp; Deletion</h2>
+      <p>
+        All settings, captured list data, appended table rows, and license status are stored locally in your browser's extension storage (<code>chrome.storage.local</code>). You can clear appended table data inside the Dropdown Popup's <code>Append</code> drawer at any time, deactivate your Pro license key from the Pro license section in the toolbar popup, or uninstall TableSnap from your browser to permanently delete all locally stored extension data.
+      </p>
+
+      <h2>6. Compliance with Chrome Web Store &amp; Edge Add-ons Policies</h2>
+      <p>
+        TableSnap's use of information received from browser APIs adheres strictly to the Chrome Web Store User Data Policy (including the Limited Use requirements) and Microsoft Edge Add-ons Developer Policies.
+      </p>
+
+      <h2>7. Changes to This Policy</h2>
+      <p>
+        If TableSnap's data handling or permissions ever change in a future update, we will update this page and revise the Effective Date above prior to publishing the updated extension version.
+      </p>
+
+      <h2>8. Contact</h2>
+      <p>
+        Questions about this Privacy Policy or TableSnap's permissions? Contact Brightloop Labs through the support contact listed on the TableSnap Chrome Web Store or Microsoft Edge Add-ons listing page, or visit <a href="./index.html">https://brightloop-lab.github.io/tablesnap/</a>.
+      </p>
+    </article>
+
+    <footer>
+      &copy; 2026 Brightloop Labs &nbsp;•&nbsp; <a href="./index.html">TableSnap Home</a>
+    </footer>
+  </main>
+</body>
+</html>
